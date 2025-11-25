@@ -136,9 +136,9 @@ SOAPBOX OFF
 /*                                |                                                   |                                   */
 /*                                | %utlfkil(d:/txt/olsreg.txt);                      |                                   */
 /*                                | %utlfkil(d:/txt/ivreg.txt);                       |                                   */
-/*                                |                                                   |                                   */
-/*                                | %utl_rbeginx;                                     |                                   */
-/*                                | parmcards4;                                       |                                   */
+/*                                | proc r;                                           |                                   */
+/*                                | export data=sd1.have r=df;                        |                                   */
+/*                                | submit;                                           |                                   */
 /*                                | library(haven)                                    |                                   */
 /*                                | library(sqldf)                                    |                                   */
 /*                                | library(AER)                                      |                                   */
@@ -186,13 +186,9 @@ SOAPBOX OFF
 /*                                |      coefiv                                       |                                   */
 /*                                |   ')                                              |                                   */
 /*                                | want                                              |                                   */
-/*                                | fn_tosas9x(                                       |                                   */
-/*                                |       inp    = want                               |                                   */
-/*                                |      ,outlib ="d:/sd1/"                           |                                   */
-/*                                |      ,outdsn ="want"                              |                                   */
-/*                                |      )                                            |                                   */
-/*                                | ;;;;                                              |                                   */
-/*                                | %utl_rendx;                                       |                                   */
+/*                                | endsubmit;                                        |                                   */
+/*                                | import data=sd1.want r=want;                      |                                   */
+/*                                | run;quit;                                         |                                   */
 /*                                |                                                   |                                   */
 /*                                | proc print data=sd1.want;                         |                                   */
 /*                                | run;quit;                                         |                                   */
@@ -856,3 +852,4 @@ NOTE: Submitted statements took :
  \___|_| |_|\__,_|
 
 */
+
