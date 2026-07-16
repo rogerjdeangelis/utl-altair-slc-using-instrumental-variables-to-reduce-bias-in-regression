@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_iv_regression_bias",
+  "source_file": "utl-altair-slc-using-instrumental-variables-to-reduce-bias-in-regression.sas",
+  "source_blob_sha": "a057c5fd873785448f8cd5937afaaa18052b8a1c",
+  "source_commit": "096f3b76dc9c1058d0ed43fee29d22d87b471ec6",
+  "notes": "DATA step + 999-obs inline cards4 dataset (draft_number, military, earnings) copied verbatim from the source .sas; libname target redirected from d:/sd1 to ./sd1. Original script's next step hands sd1.have to Altair SLC's PROC R (running R's AER::ivreg via %utl_rbeginx/%utl_rendx macros not present in this repo) -- not portable. Substituted a native PROC REG reproducing the biased-OLS leg of the author's own comparison (earnings ~ military, no instrument), matching the coefficients the author documented as expected output in the source file's comments."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-16T04:13:00Z",
+  "_captured_run_id": "r_54322fd812c44e828334fa6b4fe1714b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Library SD1 assigned path=./sd1.",
+    "NOTE: DATA sd1.have",
+    "NOTE: PROC REG data=sd1.have",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
